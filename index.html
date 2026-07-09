@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>LagoaChat | Turismo Inteligente</title>
+
+<head>
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--================ MENU ================-->
+
+<header>
+
+<nav>
+
+<div class="logo">
+
+<i class="fa-solid fa-water"></i>
+
+<h2>LagoaChat</h2>
+
+</div>
+
+<ul>
+
+<li><a href="#inicio">Início</a></li>
+
+<li><a href="#sobre">Sobre</a></li>
+
+<li><a href="#atracoes">Atrações</a></li>
+
+<li><a href="#galeria">Galeria</a></li>
+
+<li><a href="#calculadora">Calculadora</a></li>
+
+<li><a href="#chat">IA</a></li>
+
+<li><a href="#contato">Contato</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<!--================ BANNER ================-->
+
+<section class="banner" id="inicio">
+
+<div class="banner-texto">
+
+<h1>
+
+Bem-vindo à Lagoa Cristalina
+
+</h1>
+
+<p>
+
+Conheça um dos lugares mais bonitos de Presidente Figueiredo utilizando Inteligência Artificial.
+
+</p>
+
+<a href="#chat">
+
+<button>
+
+Conversar com a IA
+
+</button>
+
+</a>
+
+</div>
+
+</section>
+
+<!--================ SOBRE ================-->
+
+<section class="sobre" id="sobre">
+
+<h2>
+
+Sobre o Projeto
+
+</h2>
+
+<p>
+
+O LagoaChat foi criado para facilitar o atendimento dos turistas utilizando Inteligência Artificial.
+
+O visitante pode consultar horários, preços, localização, regras e informações importantes sem precisar esperar atendimento presencial.
+
+</p>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fa-solid fa-robot"></i>
+
+<h3>IA Inteligente</h3>
+
+<p>Respostas rápidas e automáticas.</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-clock"></i>
+
+<h3>24 Horas</h3>
+
+<p>Atendimento disponível todos os dias.</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-tree"></i>
+
+<h3>Preservação</h3>
+
+<p>Informações sobre turismo sustentável.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ ATRAÇÕES ================-->
+
+<section id="atracoes">
+
+<h2>
+
+Atrações
+
+</h2>
+
+<div class="atracoes">
+
+<div class="item">
+
+<i class="fa-solid fa-person-swimming"></i>
+
+<h3>Banho</h3>
+
+<p>Águas cristalinas para toda a família.</p>
+
+</div>
+
+<div class="item">
+
+<i class="fa-solid fa-camera"></i>
+
+<h3>Fotografia</h3>
+
+<p>Paisagens incríveis.</p>
+
+</div>
+
+<div class="item">
+
+<i class="fa-solid fa-mountain-sun"></i>
+
+<h3>Natureza</h3>
+
+<p>Contato direto com a floresta amazônica.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--================ GALERIA ================-->
+
+<section id="galeria">
+
+<h2>
+
+Galeria
+
+</h2>
+
+<div class="galeria">
+
+<img src="WhatsApp Image 2026-07-08 at 19.01.26.jpeg">
+
+<img src="WhatsApp Image 2026-07-08 at 19.03.10.jpeg">
+
+<img src="WhatsApp Image 2026-07-08 at 19.05.11.jpeg">
+
+<img src="WhatsApp Image 2026-07-08 at 19.13.49.jpeg">
+
+<img src="imagens/lagoa5.jpg">
+
+<img src="imagens/lagoa6.jpg">
+
+</div>
+
+</section>
+
+<!--================ CALCULADORA ================-->
+
+<section id="calculadora">
+
+    <h2>💰 Calculadora do Passeio</h2>
+
+    <div class="calc">
+
+        <label for="adultos">
+            👨 Adultos
+        </label>
+
+        <input
+            type="number"
+            id="adultos"
+            min="0"
+            value="1"
+        >
+
+        <label for="criancas">
+            👧 Crianças (7 anos ou mais)
+        </label>
+
+        <input
+            type="number"
+            id="criancas"
+            min="0"
+            value="0"
+        >
+
+        <button onclick="calcularPasseio()">
+            Calcular Valor
+        </button>
+
+        <h3 id="resultado">
+            💰 Valor Total: R$ 0,00
+        </h3>
+
+        <p>
+            <strong>Observação:</strong><br>
+            Crianças menores de 7 anos possuem entrada gratuita.
+        </p>
+
+    </div>
+
+</section>
+
+<!--================ CHAT IA ================-->
+
+<section id="chat">
+
+<h2>
+
+LagoaChat IA
+
+</h2>
+
+<div class="chat">
+
+<div id="mensagens">
+
+</div>
+
+<input
+
+type="text"
+
+id="pergunta"
+
+placeholder="Digite sua pergunta">
+
+<button onclick="enviar()">
+
+Enviar
+
+</button>
+
+</div>
+
+</section>
+
+<!--================ CONTATO ================-->
+
+<section id="contato">
+
+<h2>
+
+Contato
+
+</h2>
+
+<form>
+
+<input type="text" placeholder="Nome">
+
+<input type="email" placeholder="Email">
+
+<textarea placeholder="Mensagem"></textarea>
+
+<button>
+
+Enviar
+
+</button>
+
+</form>
+
+</section>
+
+<!--================ RODAPÉ ================-->
+
+<footer>
+
+<h3>
+
+LagoaChat
+
+</h3>
+
+<p>
+
+Projeto desenvolvido para o turismo sustentável.
+
+</p>
+
+<p>
+
+© 2026 Todos os direitos reservados.
+
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
